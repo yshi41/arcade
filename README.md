@@ -8,4 +8,5 @@ The apps are listed in the `apps` array near the end of the file. An app with an
 
 The number is in the footer. A fix or a small improvement adds 0.1 and a major feature moves to the next whole number. Each change adds a line here.
 
+- 1.1 (Dec 29, 2026): Video Shelf has its link.
 - 1.0 (Dec 29, 2026): first release.
